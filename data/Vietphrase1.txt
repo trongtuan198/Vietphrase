@@ -111104,7 +111104,7 @@
 失戀=thất tình
 失灵=mất linh/không nhạy/mất tác dụng/thất linh
 失令=thất lệnh
-失落=thất lạc/mất mác/mất mát/lạc
+失落=thất lạc/mất mát/lạc
 失迷=mất hướng/đi sai
 失密=lộ bí mật
 失眠=mất ngủ
@@ -361307,7 +361307,7 @@
 失落道=mất mác nói
 失落地=mất mác/mất mát
 失落感=cảm giác mất mát/cảm giác mất mác
-失落了=mất mác
+失落了=mất mát/thất lạc
 失眠的=mất ngủ
 失眠了=mất ngủ
 失眠症=chứng mất ngủ
