@@ -227166,7 +227166,7 @@
 杜司令=Đỗ tư lệnh
 杜司长=Đỗ ty trưởng
 杜所长=Đỗ đồn trưởng
-杜堂主=Đỗ Đỗ chủ/Đỗ đường chủ
+杜堂主=Đỗ đường chủ
 杜厅长=Đỗ trưởng phòng
 杜同知=Đỗ đồng tri
 杜统领=Đỗ thống lĩnh
