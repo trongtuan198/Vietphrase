@@ -159,7 +159,7 @@ export function initializeNameList(state) {
       DOMElements.nameListSaveBtn.disabled = false;
     }, 1500);
     // Dịch lại toàn bộ văn bản sau khi lưu
-    performTranslation(state, { forceText: state.lastTranslatedText });
+    performTranslation(state, { forceText: state.lastTranslatedText, skipScrollReset: true });
   });
 
   DOMElements.nameListDeleteBtn.addEventListener('click', async () => {
@@ -169,7 +169,7 @@ export function initializeNameList(state) {
       renderNameList();
       rebuildMasterData(state);
       // Dịch lại toàn bộ văn bản sau khi xóa
-      performTranslation(state, { forceText: state.lastTranslatedText });
+      performTranslation(state, { forceText: state.lastTranslatedText, skipScrollReset: true });
     }
 
   });

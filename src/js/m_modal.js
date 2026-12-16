@@ -17,8 +17,8 @@ function addPermanentName(cn, vn, state) {
   state.masterKeySet.add(cn);
   state.dictionaryTrie.insert(cn, { translation: vn, type: 'name' }, true);
 
-  // 3. Dịch lại toàn bộ văn bản để áp dụng thay đổi, giữ lại từ điển tạm thời
-  performTranslation(state, { forceText: state.lastTranslatedText, preserveTempDict: true });
+  // 3. Dịch lại toàn bộ văn bản để áp dụng thay đổi nhưng giữ nguyên vị trí cuộn
+  performTranslation(state, { forceText: state.lastTranslatedText, preserveTempDict: true, skipScrollReset: true });
 }
 
 // XỬ LÝ VIỆC XÓA NAME
@@ -35,7 +35,7 @@ async function deletePermanentName(cn, state) {
     rebuildMasterData(state);
 
     // 3. Dịch lại toàn bộ văn bản để áp dụng thay đổi, giữ lại từ điển tạm thời
-    performTranslation(state, { forceText: state.lastTranslatedText, preserveTempDict: true });
+    performTranslation(state, { forceText: state.lastTranslatedText, preserveTempDict: true, skipScrollReset: true });
   }
 }
 

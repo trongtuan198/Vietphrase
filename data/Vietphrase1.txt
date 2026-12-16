@@ -226958,7 +226958,7 @@
 赌的话=đánh cược/đánh cuộc
 赌东道=chủ sòng bạc/chủ sòng bài
 赌斗场=sân đánh cuộc
-赌对了=đánh cuộc đúng
+赌对了=đánh cược đúng
 赌对手=cược đối thủ
 赌服输=thua cuộc
 赌馆里=trong quán đánh bạc

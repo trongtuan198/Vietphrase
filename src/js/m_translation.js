@@ -386,17 +386,29 @@ export function performTranslation(state, options = {}) {
 
   DOMElements.outputPanel.innerHTML = finalContainer.innerHTML;
 
-  // Kiểm tra nếu người dùng TẮT tùy chọn giữ vị trí cuộn thì đưa thanh cuộn về đầu (0)
-  const savedSettings = JSON.parse(localStorage.getItem('displaySettings') || '{}');
-  // Mặc định là false (TẮT). Nếu người dùng BẬT (true) thì keepScroll = true.
-  const keepScroll = savedSettings.keepScroll || false;
+  // Kiểm tra cài đặt giữ vị trí cuộn
+  let keepScroll = false;
+  try {
+    const savedSettings = JSON.parse(localStorage.getItem('displaySettings') || '{}');
+    keepScroll = Boolean(savedSettings.keepScroll);
+  } catch (err) {
+    keepScroll = false;
+  }
 
-  // Nếu KHÔNG bật giữ vị trí cuộn (tức là TẮT), thì cuộn về đầu (0)
-  if (!keepScroll) {
+  // Nếu có cờ skipScrollReset (dùng khi thêm Name), giữ nguyên vị trí cuộn hiện tại
+  if (options.skipScrollReset) {
+    const currentPanelScroll = DOMElements.outputPanel.scrollTop;
+    const currentWindowScroll = window.scrollY;
+    requestAnimationFrame(() => {
+      DOMElements.outputPanel.scrollTop = currentPanelScroll;
+      window.scrollTo(window.scrollX, currentWindowScroll);
+    });
+  } else if (!keepScroll) {
     DOMElements.outputPanel.scrollTop = 0;
   }
 
   if (!options.preserveTempDict) {
     temporaryNameDictionary.clear();
   }
+
 }
