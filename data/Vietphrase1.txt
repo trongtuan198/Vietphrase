@@ -113873,7 +113873,7 @@
 书币=thư tệ
 书簿=sổ sách
 书藏=thư tàng
-书册=sách/sách vở/sách vỡ
+书册=sách/sách vở
 书痴=mọt sách/con mọt sách
 书虫=mọt sách/con mọt sách
 书橱=tủ sách/tủ đựng sách/thư thụ/quầy sách
@@ -220117,7 +220117,7 @@
 的首长=thủ trưởng
 的首長=thủ trưởng
 的首座=thủ tọa
-的书册=sách vỡ
+的书册=thư sách/sách vở
 的书架=kệ sách
 的双手=hai tay
 的说道=nói
@@ -366596,7 +366596,7 @@
 书卷内=trong sách vở
 书卷气=phong độ của người trí thức/thư quyển khí
 书卷味=mùi sách
-书卷中=trong sách vỡ
+书卷中=trong sách vở
 书库里=trong kho sách
 书库内=trong kho sách
 书库中=trong kho sách
@@ -458274,7 +458274,7 @@
 这兽群=bầy thú này
 这书案=thư án này
 这书包=túi sách này
-这书册=cái này sách vỡ
+这书册=cái này sách vở
 这书痴=Thư Si này
 这书床=thư sàng này
 这书店=tiệm sách này
